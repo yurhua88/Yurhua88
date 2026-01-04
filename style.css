@@ -1,0 +1,251 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Science+Gothic:wght@100..900&display=swap');
+
+html,body,*{
+  scroll-behavior: smooth;
+  background-color: #fff;
+  font-family:"Science Gothic", sans-serif; 
+}
+
+nav{
+  background-color: #234f78;
+  height: 6rem;
+  width: 90%;
+  text-align: center;
+  border-radius: 20px;
+  align-items: center;
+  z-index: 100;
+  margin-left: 2rem;
+  position: fixed;
+  margin-top: 1rem;
+  padding-top: 3rem;
+  justify-content: space-between;
+}
+
+nav a{
+  font-size: 30px;
+  color: #fff;
+  height: 1rem;
+  background-color: #234f78;
+  padding: 3rem;
+  padding-top: 3rem;
+  margin-top: 3rem;
+  text-decoration: none;  
+}
+
+nav a:hover{
+  color: #;
+}
+
+.Inicio{
+  height: 120rem;
+  width: 100%;
+  border-bottom: 2px solid #234f78;
+}
+
+.Inicio img {
+  display: flex;
+  align-items: center;
+  width: 25rem;
+  justify-content: center;
+  height: 25rem;
+  position: absolute;
+  top: 50%;
+  left: 30%;
+}
+
+.Inicio h1{
+  position: absolute;
+  top: 20rem ;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  left: 30%;
+  color:#234f78;
+  font-size: 60px;
+}
+
+.Inicio p{
+  position: absolute;
+  top: 25rem ;
+  font-size: 30px;
+  color:#fff;
+  left: 30%;
+}
+
+.Contato{
+  height: 100rem;
+  width: 100%;
+  border-bottom: 2px solid #234f78; 
+}
+
+#C{
+  padding-top: 10rem;
+  padding-bottom: 5rem;
+  color: #234f78;
+  font-size: 80px;
+  text-align: center;
+  align-items: center;
+}
+
+.box-C{
+  padding: 5rem;
+  width: 5rem;
+  display: flex;
+  height: 5rem;
+  margin-bottom: 5rem;
+  margin-left: 38%;
+  border-radius: 20px;
+  border:2px solid #234f78;
+  text-align: center;
+  align-items: center;
+}
+
+.Contato i{
+  font-size: 5rem;
+  border: none;
+  text-align: center;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 50%;
+  color: #234f78;
+}
+
+.Sobre{
+  height: 100rem;
+  width: 100%;
+  border-bottom: 2px solid #234f78; 
+}
+
+#S{
+  padding-top: 10rem;
+  padding-bottom: 10rem;
+  color:#234f78;
+  font-size: 80px;
+  text-align: center;
+  align-items: center;
+}
+
+.Sobre .Balão-E{
+  width: 25rem;
+  height: 40rem;
+  position: absolute;
+  border-radius: 20px;
+  left: 3rem;
+  background-color: #234f78;
+}
+
+.Sobre .Balão-D{
+  width: 25rem;
+  height: 40rem;
+  position: absolute;
+  top: 285rem;
+  border-radius: 20px;
+  right: 3rem;
+  background-color: #234f78;
+}
+
+.Sobre p{
+  text-align: center;
+  justify-content: center;
+  font-size: 30px;
+  text-align: center;
+  padding: 4rem;
+  background-color: transparent;
+  color:#fff;
+}
+
+.linha1{
+  position: absolute;
+  left: 0;
+  top: 280rem;
+  height: 1rem;
+  width: 4rem;
+  background-color: #234f78;
+}
+
+.linha2{
+  position: absolute;
+  left: 40%;
+  top: 290rem;
+  height: 1rem;
+  width: 10rem;
+  background-color: #234f78;
+}
+
+.linha3{
+ position: absolute;
+  right: 0;
+  top: 310rem;
+  height: 1rem;
+  width: 15rem;
+  background-color:#234f78; 
+}
+
+.Projeto{
+  height: 100rem;
+  width: 100%;
+  border-bottom: 2px solid #234f78; 
+}
+
+#P{
+  padding-top: 10rem;
+  padding-bottom: 9rem;
+  color:  #234f78;
+  font-size: 80px;
+  text-align: center;
+  align-items: center;
+}
+
+.main-P{
+  display: grid;
+  margin-bottom: 5rem;
+  gap: 15rem;
+  grid-template-columns:15rem 15rem;
+  grid-template-rows: 1fr 1fr;
+}
+
+.box-P{
+  border-radius: 20px;
+  border:2px solid #234f78;
+  height: 20rem;
+  width: 25rem;
+  background-color: #234f78;
+}
+
+.box-P h3{
+  background-color: transparent;
+  color:#fff;
+  text-align: center;
+  font-size: 30px;
+}
+
+.box-P img{
+  width: 200px;
+ height: 200px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding-left: 6rem;
+  align-items: center;
+  background-color: transparent;
+  color: #fff;
+}
+
+#Logo-P{
+  font-size: 50px;
+  justify-content: center;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  background-color: transparent;
+  color: #fff;
+}
+
+.box-P a{
+  background-color: transparent;
+}
+
+.box-P i{
+  font-size: 100px;
+}
